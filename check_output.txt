@@ -1,0 +1,10 @@
+Minimum-norm map and physical row differential: 4 dimension pairs passed.
+t        entropy (bits)  leading+constant    scaled error
+0.200    0.0653014225    0.0644767582       0.320245
+0.100    0.0195153986    0.0194525229       0.273066
+0.050    0.0057011325    0.0056964641       0.249336
+0.020    0.0010878362    0.0010876913       0.231419
+0.010    0.0003052664    0.0003052562       0.222697
+0.005    0.0000846481    0.0000846474       0.216274
+Physical covariance and two-excitation gradient: 6 examples passed.
+Schmidt residual entropy supporting inequality: 100 pairs passed.
